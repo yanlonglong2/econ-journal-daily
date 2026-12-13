@@ -1,0 +1,442 @@
+[
+  {
+    "name": "经济研究",
+    "short": "经济研究",
+    "issn": "0577-9154",
+    "cn": "11-1081/F",
+    "tier": "A+(TOP)",
+    "lang": "CN",
+    "url": "http://www.erj.cn/"
+  },
+  {
+    "name": "经济学(季刊)",
+    "short": "经济学(季刊)",
+    "issn": "2095-1086",
+    "cn": "11-6010/F",
+    "tier": "A",
+    "lang": "CN",
+    "url": "https://ceq.ccer.pku.edu.cn/"
+  },
+  {
+    "name": "世界经济",
+    "short": "世界经济",
+    "issn": "1002-9621",
+    "cn": "11-1138/F",
+    "tier": "A",
+    "lang": "CN",
+    "url": "http://www.jweonline.cn/"
+  },
+  {
+    "name": "金融研究",
+    "short": "金融研究",
+    "issn": "1002-7246",
+    "cn": "11-1268/F",
+    "tier": "A",
+    "lang": "CN",
+    "url": "http://www.jryj.org.cn/"
+  },
+  {
+    "name": "中国工业经济",
+    "short": "中国工业经济",
+    "issn": "1006-480X",
+    "cn": "11-3536/F",
+    "tier": "A",
+    "lang": "CN",
+    "url": "http://ciejournal.ajcass.com/"
+  },
+  {
+    "name": "会计研究",
+    "short": "会计研究",
+    "issn": "1003-2886",
+    "cn": "11-1078/F",
+    "tier": "A",
+    "lang": "CN",
+    "url": "http://www.asc.org.cn/"
+  },
+  {
+    "name": "数量经济技术经济研究",
+    "short": "数量经济技术经济研究",
+    "issn": "1000-3894",
+    "cn": "11-1087/F",
+    "tier": "A",
+    "lang": "CN",
+    "url": "http://www.jqte.net/"
+  },
+  {
+    "name": "经济学家",
+    "short": "经济学家",
+    "issn": "1003-5656",
+    "cn": "51-1312/F",
+    "tier": "A",
+    "lang": "CN",
+    "url": "https://jjxj.swufe.edu.cn/"
+  },
+  {
+    "name": "中国农村经济",
+    "short": "中国农村经济",
+    "issn": "1002-8870",
+    "cn": "11-1262/F",
+    "tier": "A",
+    "lang": "CN",
+    "url": "http://zgncjj.crecrs.org/"
+  },
+  {
+    "name": "财贸经济",
+    "short": "财贸经济",
+    "issn": "1002-8102",
+    "cn": "11-1166/F",
+    "tier": "A",
+    "lang": "CN",
+    "url": "http://cmjj.ajcass.org/"
+  },
+  {
+    "name": "American Economic Review",
+    "short": "AER",
+    "issn": "0002-8282",
+    "tier": "A+(TOP)",
+    "lang": "EN"
+  },
+  {
+    "name": "Econometrica",
+    "short": "ECMA",
+    "issn": "0012-9682",
+    "tier": "A+(TOP)",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Political Economy",
+    "short": "JPE",
+    "issn": "0022-3808",
+    "tier": "A+(TOP)",
+    "lang": "EN"
+  },
+  {
+    "name": "Quarterly Journal of Economics",
+    "short": "QJE",
+    "issn": "0033-5533",
+    "tier": "A+(TOP)",
+    "lang": "EN"
+  },
+  {
+    "name": "Review of Economic Studies",
+    "short": "REStud",
+    "issn": "0034-6527",
+    "tier": "A+(TOP)",
+    "lang": "EN"
+  },
+  {
+    "name": "Economic Journal",
+    "short": "EJ",
+    "issn": "0013-0133",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Review of Economics and Statistics",
+    "short": "REStat",
+    "issn": "0034-6535",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "International Economic Review",
+    "short": "IER",
+    "issn": "0020-6598",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Development Economics",
+    "short": "JDE",
+    "issn": "0304-3878",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Econometrics",
+    "short": "JoE",
+    "issn": "0304-4076",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Economic History",
+    "short": "JEH",
+    "issn": "0022-0507",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Economic Theory",
+    "short": "JET",
+    "issn": "0022-0531",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of International Economics",
+    "short": "JIE",
+    "issn": "0022-1996",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Labor Economics",
+    "short": "JoLE",
+    "issn": "0734-306X",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Monetary Economics",
+    "short": "JME",
+    "issn": "0304-3932",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Public Economics",
+    "short": "JPubE",
+    "issn": "0047-2727",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of the European Economic Association",
+    "short": "JEEA",
+    "issn": "1542-4766",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "RAND Journal of Economics",
+    "short": "RAND",
+    "issn": "0741-6261",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Games and Economic Behavior",
+    "short": "GEB",
+    "issn": "0899-8256",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Business & Economic Statistics",
+    "short": "JBES",
+    "issn": "0735-0015",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Environmental Economics and Management",
+    "short": "JEEM",
+    "issn": "0095-0696",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Health Economics",
+    "short": "JHE",
+    "issn": "0167-6296",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Urban Economics",
+    "short": "JUE",
+    "issn": "0094-1190",
+    "tier": "A1",
+    "lang": "EN"
+  },
+  {
+    "name": "Quantitative Economics",
+    "short": "QE",
+    "issn": "1759-7323",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Theoretical Economics",
+    "short": "TE",
+    "issn": "1933-6837",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Experimental Economics",
+    "short": "EE",
+    "issn": "1386-4157",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Applied Econometrics",
+    "short": "JAE",
+    "issn": "0883-7252",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Economic Growth",
+    "short": "JEG",
+    "issn": "1381-4338",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Human Resources",
+    "short": "JHR",
+    "issn": "0022-166X",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Review of Economic Dynamics",
+    "short": "RED",
+    "issn": "1094-2025",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "American Journal of Agricultural Economics",
+    "short": "AJAE",
+    "issn": "0002-9092",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Economic Theory",
+    "short": "ET",
+    "issn": "0938-2259",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "European Economic Review",
+    "short": "EER",
+    "issn": "0014-2921",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Economic Literature",
+    "short": "JEL",
+    "issn": "0022-0515",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Economic Perspectives",
+    "short": "JEP",
+    "issn": "0895-3309",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "American Economic Journal: Economic Policy",
+    "short": "AEJ: Policy",
+    "issn": "1945-7731",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "American Economic Journal: Microeconomics",
+    "short": "AEJ: Micro",
+    "issn": "1945-7669",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "American Economic Journal: Macroeconomics",
+    "short": "AEJ: Macro",
+    "issn": "1945-7707",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "American Economic Journal: Applied Economics",
+    "short": "AEJ: Applied",
+    "issn": "1945-7782",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Scandinavian Journal of Economics",
+    "short": "SJE",
+    "issn": "0347-0520",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Economic Geography",
+    "short": "JEG-Geo",
+    "issn": "1468-2702",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Energy Economics",
+    "short": "Energy Econ",
+    "issn": "0140-9883",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Comparative Economics",
+    "short": "JCE",
+    "issn": "0147-5967",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Economic Behavior & Organization",
+    "short": "JEBO",
+    "issn": "0167-2681",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Industrial Economics",
+    "short": "JIndE",
+    "issn": "0022-1821",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Empirical Finance",
+    "short": "JEF",
+    "issn": "0927-5398",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Population Economics",
+    "short": "JPopE",
+    "issn": "0933-1433",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "Journal of Economic Dynamics & Control",
+    "short": "JEDC",
+    "issn": "0165-1889",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "World Development",
+    "short": "WD",
+    "issn": "0305-750X",
+    "tier": "A2",
+    "lang": "EN"
+  },
+  {
+    "name": "American Economic Review: Insights",
+    "short": "AER: Insights",
+    "issn": "2640-205X",
+    "tier": "A2",
+    "lang": "EN"
+  }
+]
