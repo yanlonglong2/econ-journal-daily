@@ -87,7 +87,31 @@
     "cn": "11-1166/F",
     "tier": "A",
     "lang": "CN",
-    "url": "http://cmjj.ajcass.org/"
+    "url": "http://cmjj.ajcass.com/"
+  },
+  {
+    "name": "NBER Working Papers",
+    "short": "NBER",
+    "issn": "WP-NBER",
+    "tier": "WP",
+    "lang": "WP",
+    "url": "https://www.nber.org/papers"
+  },
+  {
+    "name": "CEPR Discussion Papers",
+    "short": "CEPR",
+    "issn": "WP-CEPR",
+    "tier": "WP",
+    "lang": "WP",
+    "url": "https://cepr.org/publications/discussion-papers"
+  },
+  {
+    "name": "IZA Discussion Papers",
+    "short": "IZA",
+    "issn": "WP-IZA",
+    "tier": "WP",
+    "lang": "WP",
+    "url": "https://www.iza.org/publications/dp"
   },
   {
     "name": "American Economic Review",

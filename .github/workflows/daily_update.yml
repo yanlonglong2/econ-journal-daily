@@ -2,7 +2,7 @@ name: Daily Econ Journal Update
 
 on:
   schedule:
-    # 每天 UTC 23:00 运行 = 北京时间每天早上 07:00
+    # 每天 UTC 23:00 运行 = 北京时间每天早上 07:00（恰好处于 DeepSeek 空闲半价时段）
     - cron: "0 23 * * *"
   workflow_dispatch:
 
@@ -24,7 +24,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Fetch latest economics papers
+      - name: Fetch latest economics papers and WPs
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
@@ -32,6 +32,10 @@ jobs:
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
           LOOKBACK_DAYS: "45"
+          CN_LOOKBACK_DAYS: "240"
+          WP_LOOKBACK_DAYS: "21"
+          AI_BACKFILL_DAYS: "7"
+          MAX_AI_PER_RUN: "80"
         run: python scripts/fetch_papers.py
 
       - name: Commit updated data
